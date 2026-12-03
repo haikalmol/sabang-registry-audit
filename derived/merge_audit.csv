@@ -1,0 +1,10 @@
+check,value
+records_worksheet_a,115
+records_worksheet_b,115
+distinct_normalised_names_a,115
+distinct_normalised_names_b,115
+duplicate_names_a,none
+duplicate_names_b,none
+one_to_one_name_match,True
+address_identical,115/115
+responsible_person_identical,115/115

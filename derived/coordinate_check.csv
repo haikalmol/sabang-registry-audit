@@ -1,0 +1,9 @@
+check,value
+coordinate_strings,55
+parsed_as_decimal_pair,55
+inside_municipal_boundary,55
+lat_min,5.794026
+lat_max,5.900042
+lon_min,95.291187
+lon_max,95.37635
+duplicated_coordinate_strings,"5.817898,95.309845"

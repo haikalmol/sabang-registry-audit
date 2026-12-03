@@ -1,0 +1,5 @@
+stratum,a,b,c,d,n,odds_ratio
+tenant=0,18,8,14,43,83,6.91
+tenant=1,27,2,2,1,32,6.75
+Mantel-Haenszel,,,,,115,"6.90 [2.61, 18.21]"
+crude (unstratified),,,,,115,12.38
