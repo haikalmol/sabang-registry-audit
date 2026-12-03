@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.xlsx
+!tests/fixture.xlsx
+.venv/
+.DS_Store
